@@ -1,0 +1,83 @@
+
+kouxue.png
+size: 2244,765
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dnmm_kj_05
+  rotate: true
+  xy: 1559, 78
+  size: 148, 242
+  orig: 148, 242
+  offset: 0, 0
+  index: -1
+dnmm_kj_06
+  rotate: true
+  xy: 850, 107
+  size: 656, 707
+  orig: 656, 707
+  offset: 0, 0
+  index: -1
+dnmm_kj_07
+  rotate: false
+  xy: 1559, 228
+  size: 359, 535
+  orig: 359, 535
+  offset: 0, 0
+  index: -1
+dnmm_kj_08
+  rotate: true
+  xy: 1920, 29
+  size: 382, 178
+  orig: 382, 178
+  offset: 0, 0
+  index: -1
+dnmm_kj_09
+  rotate: true
+  xy: 1061, 20
+  size: 85, 201
+  orig: 85, 201
+  offset: 0, 0
+  index: -1
+dnmm_kj_10
+  rotate: true
+  xy: 1264, 21
+  size: 84, 281
+  orig: 84, 281
+  offset: 0, 0
+  index: -1
+dnmm_kj_11
+  rotate: true
+  xy: 850, 2
+  size: 103, 209
+  orig: 103, 209
+  offset: 0, 0
+  index: -1
+dnmm_kj_12
+  rotate: false
+  xy: 2100, 163
+  size: 109, 248
+  orig: 109, 248
+  offset: 0, 0
+  index: -1
+dnmm_kj_13
+  rotate: true
+  xy: 1803, 64
+  size: 162, 104
+  orig: 162, 104
+  offset: 0, 0
+  index: -1
+dnmm_kj_14
+  rotate: false
+  xy: 2, 5
+  size: 846, 758
+  orig: 846, 758
+  offset: 0, 0
+  index: -1
+dnmm_kj_15
+  rotate: false
+  xy: 1920, 413
+  size: 322, 350
+  orig: 322, 350
+  offset: 0, 0
+  index: -1

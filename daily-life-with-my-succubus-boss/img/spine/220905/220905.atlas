@@ -1,0 +1,138 @@
+220905.png
+size:4096,4096
+filter:Linear,Linear
+back
+bounds:1932,2101,1922,1082
+back(2)
+bounds:1,2097,1930,1086
+body down skin1B
+bounds:2643,775,1223,874
+body down skin2 3
+bounds:1464,968,1223,874
+rotate:180
+body up skin1
+bounds:673,274,674,1129
+rotate:270
+body up skin2
+bounds:1707,457,674,1129
+rotate:90
+body up skin3
+bounds:1,824,674,1129
+rotate:90
+breast L skin2 3
+bounds:1,149,295,377
+rotate:90
+breast L skin2 3B
+bounds:2448,151,295,377
+breast R skin2 3
+bounds:794,1,289,319
+rotate:90
+breast R skin2 3B
+bounds:1,1499,289,319
+breast skin1
+bounds:1,443,523,380
+earL
+bounds:1,1378,83,120
+eyeL act1 3 9
+bounds:1101,1991,152,105
+offsets:0,5,152,110
+eyeL act2 4 10
+bounds:1193,1887,152,104
+eyeL act5 11
+bounds:1254,1998,149,98
+eyeL act6 12
+bounds:388,1545,163,108
+eyeL act7 8 13 14
+bounds:542,1217,147,89
+offsets:0,0,155,89
+eyeR act1 2 3 4 9 10
+bounds:1362,1465,111,97
+eyeR act5 6 11 12
+bounds:687,1218,108,95
+eyeR act7 8 13 14
+bounds:1344,1563,109,109
+foot L
+bounds:3527,137,309,345
+rotate:90
+hair
+bounds:438,123,486,434
+rotate:90
+hairB
+bounds:2744,124,226,782
+rotate:90
+hairM
+bounds:266,1513,121,278
+offsets:0,7,121,285
+hairR
+bounds:1672,1631,129,259
+head act1 3 9
+bounds:3528,447,371,449
+rotate:180
+head act2 4 10
+bounds:3179,315,371,449
+head act5 6 11 12
+bounds:2807,315,371,449
+head act7 8 13 14
+bounds:1351,1647,371,449
+man L arm
+bounds:810,973,586,342
+man act
+bounds:1,1286,1473,810
+man act1 2 3 9
+bounds:1932,1290,1473,810
+megane act1to8
+bounds:2358,11,365,214
+rotate:180
+mou act1 3 9
+bounds:383,1656,76,40
+offsets:0,0,82,40
+mou act2 4 10
+bounds:1117,1964,60,27
+mou act5 7 8 11 13 14
+bounds:1043,2055,51,41
+mou act6 12
+bounds:1,1885,71,50
+offsets:0,0,71,60
+nipple L1_skin2 3
+bounds:1,1818,116,66
+nipple L2_skin2 3
+bounds:1,1880,46,26
+offsets:0,0,46,29
+penis act4 10
+bounds:1125,1184,320,204
+offsets:0,0,320,240
+penis act5 6 7 8 11 12 13 14
+bounds:3721,1650,147,373
+offsets:0,6,147,379
+shirt UpB_skin2
+bounds:1,988,68,101
+shirt Up_skin2
+bounds:1667,155,591,247
+smoke
+bounds:1716,1919,192,177
+water1
+bounds:3570,1650,267,150
+rotate:90
+water10
+bounds:3419,1650,267,150
+rotate:90
+water11
+bounds:3021,8,267,150
+water12
+bounds:2186,4,267,150
+water2
+bounds:1918,4,267,150
+water3
+bounds:1650,49,267,150
+water4
+bounds:1382,123,267,150
+water5
+bounds:1114,123,267,150
+water6
+bounds:306,8,267,150
+water7
+bounds:1853,1176,267,150
+water8
+bounds:807,555,267,150
+water9
+bounds:542,1066,267,150
