@@ -29084,5 +29084,24 @@
     "剩餘:": "Còn lại:",
     "送給看關押凱瑟琳的哥布林2杯\\I[443]清爽果汁，獲得新情報。": "Tặng cho goblin canh giữ Katherine 2 ly\\I[443]nước ép sảng khoái, nhận tin tình báo mới."
   },
-  "pictures": {}
+"pictures": {
+    "img/titles2/command_0.png": "img/titles2/Command_0eng.png",
+    "img/titles2/command_1.png": "img/titles2/Command_1eng.png",
+    "img/titles2/command_2.png": "img/titles2/Command_2eng.png",
+    "img/titles2/command_3.png": "img/titles2/Command_3eng.png",
+    "img/titles2/command_4.png": "img/titles2/Command_4eng.png",
+    "img/pictures/1書頁走私者家1.png": "img/pictures/1書頁走私者家1eng.png",
+    "img/pictures/1書頁妮特家資料.png": "img/pictures/1書頁妮特家資料en.png",
+    "img/pictures/1書頁首領辦公室資料.png": "img/pictures/1書頁首領辦公室資料en.png",
+    "img/pictures/1書頁陽光礦洞.png": "img/pictures/1書頁陽光礦洞eng.png",
+    "img/pictures/1書頁農場別墅1.png": "img/pictures/1書頁農場別墅1eng.png",
+    "img/pictures/1書頁農場別墅2.png": "img/pictures/1書頁農場別墅2eng.png",
+    "img/pictures/1書頁遗迹巨卵调查.png": "img/pictures/1書頁遗迹巨卵调查en.png",
+    "img/pictures/1書頁精灵女王露达治疗生育报告.png": "img/pictures/1書頁精灵女王露达治疗生育报告en.png",
+    "img/pictures/1書頁學者家資料.png": "img/pictures/1書頁學者家資料en.png",
+    "img/pictures/2003.png": "img/pictures/2004.png",
+    "img/pictures/2旁白5.png": "img/pictures/2004.png",
+    "img/pictures/2长老旁白1.png": "img/pictures/2长老旁白eng1.png",
+    "img/pictures/2zhangjie2_cn.png": "img/pictures/2zhangjie2_en.png"
+  }
 }
